@@ -1,0 +1,5 @@
+model,MAE,RMSE,R2,cv_r2_mean,cv_r2_std
+Linear Regression (Lab 2),16573.0,22432.0,0.8143,0.841,0.0143
+"Decision Tree, depth 8 (Lab 4)",15595.0,23039.0,0.8041,0.8283,0.0234
+"Random Forest, default (Lab 5)",10214.0,15968.0,0.9059,0.8996,0.0174
+"Random Forest, TUNED (GridSearchCV)",10914.0,16589.0,0.8984,0.8991,0.0094

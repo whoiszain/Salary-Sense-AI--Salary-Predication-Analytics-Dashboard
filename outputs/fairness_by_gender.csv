@@ -1,0 +1,3 @@
+gender,n,mean_actual,mean_pred,mean_error_pct
+Female,161,106503,106815,-1.34
+Male,193,120249,118332,1.0
